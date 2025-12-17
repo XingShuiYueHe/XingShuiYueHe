@@ -1,0 +1,12 @@
+.DS_Store
+Logs
+Temp
+UserSettings
+Library
+Spine
+Spine Examples
+apk
+obj
+.vscode
+.vsconfig
+Assets/StreamingAssets/

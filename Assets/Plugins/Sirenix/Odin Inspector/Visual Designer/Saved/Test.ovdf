@@ -1,0 +1,29 @@
+OVDF v1.0
+Test, Assembly-CSharp
+
+# $BdoJNr9M3UULTQvGLZX2SE
+Position: $root:3
++ [Sirenix.OdinInspector.BoxGroupAttribute]
+	GroupName = "box"
+
+# num
+Position: $BdoJNr9M3UULTQvGLZX2SE:1
+Visibility: Shown
++ [Sirenix.OdinInspector.ProgressBarAttribute]
+	Max = 10
+	ColorGetter = "cyan"
+	BackgroundColorGetter = ""
+	Min = 0
+	Segmented = True
+
+# Start
+Visibility: Hidden
+
+# numbertype
++ [Sirenix.OdinInspector.EnumToggleButtonsAttribute]
+
+# name
+Position: $BdoJNr9M3UULTQvGLZX2SE:0
++ [Sirenix.OdinInspector.SuffixLabelAttribute]
+	Label = "$numbertype"
+	Overlay = True
